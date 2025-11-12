@@ -30,7 +30,7 @@ export function MultilingualCard({
       </CardHeader>
       <CardContent>
         <Tabs defaultValue={firstLanguage} className="w-full">
-          <TabsList className="grid w-full gap-2 grid-cols-5 lg:grid-cols-5">
+          <TabsList className="grid w-full gap-2 grid-cols-5 lg:grid-cols-5 min-h-fit">
             {languages.map(([lang]) => (
               <TabsTrigger key={lang} value={lang} className="text-xs sm:text-sm">
                 {lang}
@@ -42,8 +42,8 @@ export function MultilingualCard({
             <TabsContent key={lang} value={lang} className="mt-6">
               <div className="space-y-4">
                 <div className="flex items-center justify-between">
-                  <Badge variant="secondary">{lang}</Badge>
-                  <span className="text-xs text-muted-foreground">{text.length} characters</span>
+                  {/* <Badge variant="secondary">{lang}</Badge> */}
+                  {/* <span className="text-xs text-muted-foreground">{text.length} characters</span> */}
                 </div>
                 <div className="rounded-lg bg-muted p-6 min-h-24 flex items-center">
                   <p className="text-lg font-medium leading-relaxed text-balance">{text}</p>

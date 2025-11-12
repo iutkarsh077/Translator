@@ -25,7 +25,7 @@ const HeroSection = () => {
       const res = await axios.post(`/api/grok`, {
         sentence,
       })
-      console.log(res.data.data)
+      // console.log(res.data.data)
       setResult(JSON.parse(res?.data.data))
     } catch (error) {
       console.log(error)
@@ -95,7 +95,7 @@ const HeroSection = () => {
         </div>
 
         <p className="text-center text-sm text-slate-500">
-          Supports: English, Hindi, Hinglish, Urdu, Punjabi, Bengali, Tamil, Telugu, Gujarati, Marathi
+          Supports: English, Hindi, Hinglish, Urdu, Punjabi, Kashmiri, Bhojpuri, Bengali, Tamil, Telugu, Gujarati, Marathi
         </p>
       </div>
 
